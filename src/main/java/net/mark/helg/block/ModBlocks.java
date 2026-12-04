@@ -13,7 +13,7 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
@@ -25,14 +25,14 @@ public class ModBlocks {
                     .strength(1f)
                     .explosionResistance(1f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.ROOTED_DIRT)));
+                    .sound(BlockSoundSets.ROOTED_DIRT)));
 
     public static final Block HELGERITE_BLOCK = registerBlock("helgerite_block",
             properties -> new Block(properties
                     .strength(5f)
                     .explosionResistance(5f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.GRAVEL)));
+                    .sound(BlockSoundSets.GRAVEL)));
 
 
     /* temp block to handle "changing the id" */
@@ -41,7 +41,7 @@ public class ModBlocks {
                     .strength(5f)
                     .explosionResistance(5f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.GRAVEL)));
+                    .sound(BlockSoundSets.GRAVEL)));
 
 
 

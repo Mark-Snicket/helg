@@ -8,7 +8,6 @@ import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.resources.Identifier;
-import net.minecraft.util.Mth;
 
 public class HelgeriteModel extends EntityModel<HelgeriteRenderState> {
     public static final ModelLayerLocation HELGERITE = new ModelLayerLocation(Identifier.fromNamespaceAndPath(Helg.MOD_ID, "helgerite"), "main");
@@ -44,7 +43,7 @@ public class HelgeriteModel extends EntityModel<HelgeriteRenderState> {
     }
 
     private void applyHeadRotation(float headYaw) {
-        headYaw = Mth.clamp(headYaw, -30.0f, 30.0f);
+        headYaw = Math.clamp(headYaw, -30.0f, 30.0f);
 
         this.helgerite.yRot = headYaw * ((float)Math.PI / 180F);
     }

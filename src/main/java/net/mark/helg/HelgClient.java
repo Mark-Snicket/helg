@@ -6,12 +6,15 @@ import net.mark.helg.entity.ModEntities;
 import net.mark.helg.entity.client.helgerite.HelgeriteModel;
 import net.mark.helg.entity.client.helgerite.HelgeriteRenderer;
 import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.core.Registry;
 
 public class HelgClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ModelLayerRegistry.registerModelLayer(HelgeriteModel.HELGERITE, HelgeriteModel::getTexturedModelData);
-        EntityRenderers.register(ModEntities.HELGERITE, HelgeriteRenderer::new);
+        /*EntityRenderers.register(
+                Registry.register(),
 
+                ModEntities.HELGERITE, HelgeriteRenderer::new);*/
     }
 }

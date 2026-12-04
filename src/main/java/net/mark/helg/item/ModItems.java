@@ -34,7 +34,7 @@ public class ModItems {
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.HELGERITE_ARMOR_MATERIAL, ArmorType.BOOTS)));
 
     public static final Item HELGERITE_SPAWN_EGG = registerItem("helgerite_spawn_egg",
-            properties -> new SpawnEggItem(properties.spawnEgg(ModEntities.HELGERITE)));
+            properties -> new SpawnEggItem(properties.spawns(ModEntities.HELGERITE)));
 
     public static final Item HELG_HORSE_ARMOR = registerItem("helg_horse_armor",
             properties -> new Item(properties.horseArmor(ModArmorMaterials.HELG_ARMOR_MATERIAL)));
